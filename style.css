@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&display=swap");
+
+.testimonial {
+   background-color: rgb(197, 190, 190);
+   margin: 20px;
+   border-radius: 10px;
+}
+
+.testimonial-container {
+    background-color: hsl(214, 17%, 92%);
+    display: grid;
+    grid-template-columns: 4;
+    grid-template-rows: 2;
+    justify-content: center;
+    gap: 20px;
+    grid-template-areas: 
+        "clifford clifford walters whittle"
+        "harmon abrams abrams whittle";
+}
+
+.clifford {
+    grid-area: clifford;
+    background-color: hsl(263, 55%, 52%);
+    color: white;
+    padding: 35px;
+    margin: 10px;
+    gap: 20px;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-size: 13px;
+}
+
+.clifford h4,
+.clifford p {
+    margin: 0;
+}
+
+.clifford img {
+    float: left;
+    margin-right: 15px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid hsl(264, 82%, 80%);
+ }
+
+.walters {
+    grid-area: walters;
+    background-color: hsl(217, 19%, 35%);
+    color: white;
+    padding: 25px;
+    margin: 10px;
+    gap: 20px;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-size: 13px;
+}
+
+.walters h4,
+.walters p {
+    margin: 0;
+}
+
+.walters img {
+    float: left;
+    margin-right: 15px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid hsl(264, 82%, 80%);
+ }
+
+.harmon {
+    grid-area: harmon;
+    background-color: white;
+    color: hsl(217, 19%, 35%);
+    padding: 15px;
+    margin: 10px;
+    gap: 20px;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-size: 13px;
+}
+
+.harmon h4,
+.harmon p {
+    margin: 0;
+}
+
+.harmon img {
+    float: left;
+    margin-right: 15px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid hsl(264, 82%, 80%);
+ }
+
+.abrams {
+    grid-area: abrams;
+    background-color: hsl(219, 29%, 14%);
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    gap: 20px;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-size: 13px;
+}
+
+.abrams h4,
+.abrams p {
+    margin: 0;
+}
+
+.abrams img {
+    float: left;
+    margin-right: 15px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid hsl(264, 82%, 80%);
+ }
+
+.whittle {
+    grid-area: whittle;
+    background-color: white;
+    color: hsl(217, 19%, 35%);
+    padding: 20px;
+    margin: 10px;
+    gap: 20px;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-size: 13px;
+}
+
+.whittle h4,
+.whittle p {
+    margin: 0;
+}
+
+.whittle img {
+    float: left;
+    margin-right: 15px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid hsl(264, 82%, 80%);
+ }
+
+p1 {
+    color:hsl(264, 82%, 80%);
+}
+
+p2 {
+    color: hsl(0, 0%, 81%)
+}
+
+p3 {
+    color: hsl(224, 10%, 45%);
+}
